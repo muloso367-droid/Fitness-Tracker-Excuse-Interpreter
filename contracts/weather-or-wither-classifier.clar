@@ -61,7 +61,7 @@
     severity-level: uint,
     classification: uint,
     timestamp: uint,
-    block-height: uint
+    stacks-block-height: uint
   }
 )
 
@@ -198,7 +198,7 @@
       usage-count: new-count,
       avg-severity: new-avg,
       legitimate-rate: new-rate,
-      last-used: block-height
+      last-used: stacks-block-height
     })
     true
   )
@@ -217,8 +217,8 @@
       legitimate-count: u0,
       whiny-count: u0,
       credibility-score: u50,
-      last-submission-height: block-height,
-      registered-at: block-height
+      last-submission-height: stacks-block-height,
+      registered-at: stacks-block-height
     }))
   )
 )
@@ -251,8 +251,8 @@
       weather-condition: condition,
       severity-level: severity,
       classification: classification,
-      timestamp: block-height,
-      block-height: block-height
+      timestamp: stacks-block-height,
+      stacks-block-height: stacks-block-height
     })
     
     ;; Update user record
@@ -261,7 +261,7 @@
       legitimate-count: new-legitimate,
       whiny-count: new-whiny,
       credibility-score: new-credibility,
-      last-submission-height: block-height,
+      last-submission-height: stacks-block-height,
       registered-at: (get registered-at record)
     })
     

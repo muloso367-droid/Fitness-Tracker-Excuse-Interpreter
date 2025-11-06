@@ -47,7 +47,7 @@
     user: principal,
     distance: uint,
     timestamp: uint,
-    block-height: uint,
+    stacks-block-height: uint,
     intent-level: (string-ascii 20)
   }
 )
@@ -146,8 +146,8 @@
       total-checks: u0,
       intent-score: u0,
       last-distance: u0,
-      last-check-height: block-height,
-      registered-at: block-height
+      last-check-height: stacks-block-height,
+      registered-at: stacks-block-height
     }))
   )
 )
@@ -170,8 +170,8 @@
     (map-set proximity-events event-id {
       user: user,
       distance: distance,
-      timestamp: block-height,
-      block-height: block-height,
+      timestamp: stacks-block-height,
+      stacks-block-height: stacks-block-height,
       intent-level: intent-level
     })
     
@@ -180,7 +180,7 @@
       total-checks: new-checks,
       intent-score: new-total-score,
       last-distance: distance,
-      last-check-height: block-height,
+      last-check-height: stacks-block-height,
       registered-at: (get registered-at profile)
     })
     
@@ -201,7 +201,7 @@
     )
     (ok (map-set shoe-registry { user: tx-sender, shoe-id: shoe-id } {
       shoe-name: shoe-name,
-      registered-at: block-height,
+      registered-at: stacks-block-height,
       last-seen-distance: u0
     }))
   )
